@@ -1,7 +1,7 @@
 # Alexa Curtis
 
 ### About Me
-Freshman at Dartmouth College | Prospective Computational Linguistics and Economics Major
+Freshman at Dartmouth College | Prospective Computer Science and/or Engineering Modified with Environmental Studies Major
 
 
 ---
